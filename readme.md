@@ -1,0 +1,1 @@
+See [narrative.md](narrative.md) for the background, [sources.md](sources.md) for references and [setup.md](setup.md) for how the project is set up
